@@ -1,0 +1,194 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+    padding-top: 60px; /* Prevent overlap with fixed header */
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 10px 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    position: fixed; /* Fixed position */
+    top: 0; /* Stick to the top */
+    width: 100%; /* Full width */
+    z-index: 1000; /* Stay above other content */
+}
+
+.container {
+    display: flex;
+    margin-top: 60px; /* Add margin to avoid overlap with header */
+}
+
+.sidebar {
+    position: fixed; /* Fixed position */
+    top: 60px; /* Below the header */
+    width: 250px;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    height: calc(100vh - 60px); /* Full height minus header height */
+    overflow-y: auto; /* Enable scrolling if content exceeds the height */
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+    margin-left: 300px; /* Leave more space for the fixed sidebar */
+}
+.sidebar a {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    color: #333;
+    text-decoration: none;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+        .sidebar a:hover, .sidebar a.active {
+            background-color: #007bff;
+            color: #fff;
+        }
+        .sidebar a i {
+            margin-right: 10px;
+        }
+       
+        
+        .header .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #007bff;
+        }
+        .header .nav {
+            display: flex;
+            align-items: center;
+        }
+        .header .nav a {
+            margin-left: 20px;
+            color: #333;
+            text-decoration: none;
+        }
+        .header .nav a:hover {
+            color: #007bff;
+        }
+        .header .nav .icon {
+            font-size: 20px;
+            margin-left: 20px;
+        }
+        .main-content {
+            display: flex;
+            justify-content: space-between;
+        }
+        .card {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        .card h3 {
+            margin-top: 0;
+        }
+        .card .chart {
+            height: 200px;
+            background-color: #f1f1f1;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .card .chart img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+        .card .appointment {
+            background-color: #007bff;
+            color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .card .appointment h4 {
+            margin: 0;
+        }
+        .card .appointment .btn {
+            background-color: #fff;
+            color: #007bff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .card .appointment .btn:hover {
+            background-color: #f1f1f1;
+        }
+        .card .list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .card .list li {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #f1f1f1;
+        }
+        .card .list li:last-child {
+            border-bottom: none;
+        }
+        .card .list li img {
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            margin-right: 10px;
+        }
+        .card .list li .info {
+            flex: 1;
+        }
+        .card .list li .info h4 {
+            margin: 0;
+            font-size: 16px;
+        }
+        .card .list li .info p {
+            margin: 0;
+            color: #666;
+        }
+        .card .list li .amount {
+            font-weight: bold;
+        }
+        .card .list li .date {
+            color: #666;
+        }
+        .card .list li .icon {
+            color: #007bff;
+            cursor: pointer;
+        }
+
+
+        @media (max-width: 768px) {
+            .header .nav {
+                display: none;
+            }
+            .sidebar {
+                width: 100%;
+                height: auto;
+            }
+            .sidebar a {
+                justify-content: center;
+            }
+            .main-content {
+                flex-direction: column;
+            }
+
+             
+        }
+
+
+  

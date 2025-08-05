@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\Pragya\Documents\workspace-spring-tool-suite-4-4.24.0.RELEASE\130springBootMVCdemo"/>
+			<item value="C:\Users\Pragya\Documents\workspace-spring-tool-suite-4-4.24.0.RELEASE"/>
+			<item value="C:\Users\Pragya\Pictures\130springBootMVCdemo"/>
+			<item value="C:\Users\Pragya\Pictures"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="oy"/>
+			<item value="ontwothree"/>
+			<item value="heyu"/>
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+</section>

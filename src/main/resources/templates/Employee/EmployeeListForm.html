@@ -1,0 +1,53 @@
+
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Employee List</title>
+</head>
+<body>
+	<th:block th:insert="header.html"></th:block>
+	<div>
+		<table>
+			<thead>
+				<tr>
+					<th>Company Name</th>
+					<th>DOB </th>
+					<th>Email</th>
+					<th>First Name</th>
+					<th>Gender</th>
+					<th>joinDate</th>
+					<th>LastName</th>
+					<th>Phone</th>
+					<th>Post</th>
+					<th>Salary</th>
+					<th>Address</th>
+					<th>Action</th>			
+				</tr>
+			</thead>
+			<tbody>
+				<tr th:each="e : ${eList}">
+					<td th:text=${e.companyName}></td>
+					<td th:text=${e.dob}></td>
+					<td th:text=${e.email}></td>
+					<td th:text=${e.fname}></td>
+					<td th:text=${e.gender}></td>
+					<td th:text=${e.joinDate}></td>
+					<td th:text=${e.lname}></td>
+					<td th:text=${e.phone}></td>
+					<td th:text=${e.post}></td>
+					<td th:text=${e.salary}></td>
+					<td th:text=${e.address}></td>
+					
+					<td>
+						<a th:href="@{/dept/edit(id=${e.id})}"><input type="submit" value="Edit"></a>
+						<a th:href="@{/dept/delete(id=${e.id})}"><input type="submit" value="Delete"></a>
+					</td>
+					
+				</tr>
+			</tbody>
+		</table>
+	</div>
+
+</body>
+
+</html>

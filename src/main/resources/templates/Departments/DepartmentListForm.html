@@ -1,0 +1,37 @@
+
+
+<html xmlns:th="https://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Department List</title>
+</head>
+<body>
+	<th:block th:insert="header.html"></th:block>
+	<div>
+		<table>
+			<thead>
+				<tr>
+					<th>Department Name</th>
+					<th>Department Head</th>
+					<th>Department Phone</th>
+					<th>Action</th>
+					
+				</tr>
+			</thead>
+			<tbody>
+				<tr th:each="d : ${dList}">
+					<td>[[${d.dept_name}]]</td>
+					<td>[[${d.dept_head}]]</td>
+					<td>[[${d.dept_phone}]]</td>
+					<td>
+						<a th:href="@{/dept/edit(id=${d.id})}"><input type="submit" value="Edit"></a>
+						<a th:href="@{/dept/delete(id=${d.id})}"><input type="submit" value="Delete"></a>
+					</td>
+					
+				</tr>
+			</tbody>
+		</table>
+	</div>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+
+<html xmlns:th="https://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	  <div class="header">
+	  
+   <div class="logo">
+    PRAGYA
+   </div>
+   <div class="nav">
+   
+    <a href="/department">
+     AddDepartment
+    </a>
+    <a href="/departmentList">
+     List Department
+    </a>
+    <a href="/employee">
+     Add Employee
+    </a>
+    <a href="/employeeList">
+     EmployeeList
+    </a>
+    <a href="/gallery">
+     Gallery
+    </a>
+    <a href="/upload">
+     Upload
+    </a>
+    <a href="/profile">
+     Profile
+    </a>
+    
+    <a href="/contact">
+     Contact
+    </a>
+    <form action="/logout">
+    		<h5>Welcome:[[${session.activeuser.fname}]]</h5>
+     		<button>Logout<i class="fas fa-user-circle icon">
+    </i></button>
+    </form>
+   </div>
+  </div>
+
+</body>
+</html>

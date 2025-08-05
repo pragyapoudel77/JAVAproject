@@ -1,0 +1,20 @@
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Upload</title>
+</head>
+<body>
+	<th:block th:insert="header.html"></th:block>
+	<h1>Department Details</h1>
+	
+	<div><form action="/upload" method="post" enctype="multipart/form-data">
+		 Select : <input type="file" name="image">
+			<br><br>
+		 <input type="submit" value="Add">
+		 </form>
+		 
+		 [[${message}]]
+		 
+	</div>
+</body>
+</html>

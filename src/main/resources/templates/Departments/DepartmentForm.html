@@ -1,0 +1,22 @@
+<html xmlns:th="http://www.thymeleaf.org">
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<th:block th:insert="header.html"></th:block>
+	<h1>Department Details</h1>
+	
+	<div><form action="/department" method="post">
+		 Department Name <input type="text" name="dept_name">
+			<br><br>
+		 Department Head <input type="text" name="dept_head">
+		 	<br><br>
+		 Phone <input type="text" name="dept_phone">
+		 	<br><br>
+		 <input type="submit" value="Add">
+		 </form>
+	</div>
+</body>
+</html>

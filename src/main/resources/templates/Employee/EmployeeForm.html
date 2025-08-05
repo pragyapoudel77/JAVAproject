@@ -1,0 +1,68 @@
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Employee</title>
+</head>
+<body>
+	<th:block th:insert="header.html"></th:block>
+	<h1>Employee Details</h1>
+	
+	<div>
+		<form action="/employee" method="post">
+		 First Name <input type="text" name="fname">
+			<br><br>
+		 Last Name <input type="text" name="lname">
+		 	<br><br>
+		 Gender <input type="radio" name="gender" value="male"> Male
+		 		<input type="radio" name="gender" value="female">Female
+		 		<input type="radio" name="gender" value="others"> Others
+		 	<br><br>
+		 Date-Of-Birth <input type="date" name="dob">
+			<br><br>
+		 	
+		 Phone <input type="text" name="phone">
+			<br><br>
+		 email <input type="email" name="email">
+		 	<br><br>
+		 CompanyName <input type="text" name="companyName">
+		 	<br><br>
+		 Post <input type="text" name="post">
+			<br><br>
+		 Salary <input type="number" name="salary">
+		 	<br><br>
+		 Department <select>
+		 				<option value="">select</option>
+		 				<option th:each="d: ${dList}" th:value="${d.id}">[[${d.dept_name}]]</option>
+		 			</select>
+		 		<br><br>
+		 JoinDate<input type="Date" name="joinDate">
+		 	<br><br>
+		 Country<input type="text" name="address.country">
+		 	<br><br>
+		 City<input type="text" name="address.city">
+		 	<br><br>
+		 State<select type="text" name="address.state">
+		 		<option value="">select</option>
+		 		<option value="state-1">State-1</option>
+		 		<option value="state-2">State-2</option>
+		 		<option value="state-3">State-3</option>
+		 		<option value="state-4">State-4</option>
+		 		<option value="state-5">State-5</option>
+		 		<option value="state-6">State-6</option>
+		 		<option value="state-7">State-7</option>
+		 	</select>
+		 	<br><br>
+		 Zipcode<input type="text" name="address.zipcode">
+		 	<br><br>
+		 Projects<input type="checkbox" name="projects" value="project-1"> Project-1
+		 		<input type="checkbox" name="projects" value="project-2">Project-2
+		 		<input type="checkbox" name="projects" value="project-3"> Project-3
+		 		<input type="checkbox" name="projects" value="project-4">Project-4
+		 		<input type="checkbox" name="projects" value="project-5"> Project-5
+		 <br><br>
+		 
+		 <input type="submit" value="Add">
+		 </form>
+	</div>
+</body>
+</html>

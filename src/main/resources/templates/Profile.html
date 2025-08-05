@@ -1,0 +1,24 @@
+<html xmlns:"https://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Profile</title>
+</head>
+<body>
+	<th:block th:insert="header.html"></th:block>
+	<h1>Your Profile</h1>
+	
+	<div>
+		FirstName[[${session.activeuser.fname}]]
+	
+	</div>
+	<div>
+		LastName[[${session.activeuser.lname}]]
+	
+	</div>
+	<div>
+		UserName[[${session.activeuser.username}]]
+	
+	</div>
+	
+</body>
+</html>

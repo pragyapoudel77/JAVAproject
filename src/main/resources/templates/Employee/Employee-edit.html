@@ -1,0 +1,47 @@
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+<meta charset="UTF-8">
+<title>Edit Employee</title>
+</head>
+<body>
+	<div>
+		<form action="/employee" method="post" th:object="${dModel}">
+		 First Name <input type="text" th:field="${fname}" >
+			<br><br>
+		 Last Name <input type="text" th:field="${lname}">
+		 	<br><br>
+		 Gender <input type="radio" th:field="${gender}" value="male"> Male
+		 		<input type="radio" th:field="${gender}" value="female">Female
+		 		<input type="radio" th:field="${gender}" value="others"> Others
+		 	<br><br>
+		 Date-Of-Birth <input type="date" th:field="${dob}">
+			<br><br>
+		 	
+		 Phone <input type="text" th:field="${phone}">
+			<br><br>
+		 email <input type="email" th:field="${email}">
+		 	<br><br>
+		 CompanyName <input type="text" th:field="${companyName}">
+		 	<br><br>
+		 Post <input type="text" th:field="${post}">
+			<br><br>
+		 Salary <input type="number" th:field="${salary}">
+		 	<br><br>
+		 Department <select th:field>
+		 				<option value="">select</option>
+		 				<option th:each="d: ${dList}" th:value="${d.id}">[[${d.dept_name}]]</option>
+		 			</select>
+		 		<br><br>
+		 JoinDate<input type="Date" th:field="${joinDate}">
+		 	<br><br>
+		 Country<input type="text" th:field="${address}">
+		
+		 
+		 
+		 <input type="submit" value="Add">
+		 </form>
+	</div>
+
+</body>
+</html>

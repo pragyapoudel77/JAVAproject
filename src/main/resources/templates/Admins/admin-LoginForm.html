@@ -1,0 +1,32 @@
+<html xmlns:th="http://www.thymeleaf.org">
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Hospital Management System</title>
+</head>
+<body>
+
+	<h1>Welcome to Hospital Management System</h1>
+	
+	<hr>
+	
+	<p>Manage doctors, nurses,patients and departments efficiently</p>
+	
+	<hr>
+	
+	<form action="/login" method = "post">
+	
+		<p style="color:red">[[${message}]]</p>
+	
+		UserName <input type="text" name="username"> <br><br>
+		Password <input type="password" name="password"> <br><br>
+		
+				 <input type = "submit" value="Login">
+	
+	
+	</form>
+	
+	<a href="/signup">CREATE NEW ACCOUNT</a>
+
+</body>
+</html>

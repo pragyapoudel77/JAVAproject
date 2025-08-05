@@ -1,0 +1,17 @@
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<th:block th:insert="header.html"></th:block>
+	<h1>Image Gallery</h1>
+	
+	<div>
+		<span th:each="imgname : ${imgList}">
+			<img th:src="@{'/images/'+ ${imgname}}" >
+		</span>
+	</div>
+
+</body>
+</html>

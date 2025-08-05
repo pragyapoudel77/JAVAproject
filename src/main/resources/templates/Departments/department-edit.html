@@ -1,0 +1,22 @@
+
+<html xmlns:th = "https://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Department Edit</title>
+</head>
+<body>
+	<div><form action="/department" method="post" th:object="${dModel}">
+		 Department Name <input type="text" th:field="*{dept_name}">
+			<br><br>
+		 Department Head <input type="text" th:field="*{dept_head}">
+		 	<br><br>
+		 Phone <input type="text" th:field="*{dept_phone}">
+		 	<br><br>
+		 <input type="submit" value="Update">
+		 <input type="hidden" th:field="*{id}">
+		 
+		 </form>
+	</div>
+
+</body>
+</html>
